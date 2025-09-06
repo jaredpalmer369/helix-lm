@@ -1,0 +1,20 @@
+base_model: mistral-7b
+seq_len: 2048
+batch_size: 2
+grad_accum: 32     # effective ≈ 64
+lr: 2.0e-4
+warmup_ratio: 0.03
+scheduler: cosine
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+quantization:
+  qlora: true
+  bits: 4
+  double_quant: true
+save_steps: 500
+eval_steps: 500
+logging_steps: 50
+epochs: 1
+early_stop_patience: 2

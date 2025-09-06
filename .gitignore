@@ -1,0 +1,17 @@
+# Python env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data (don’t commit big files)
+ml/data/**/train.jsonl
+ml/data/**/dev.jsonl
+ml/checkpoints/
+ml/logs/
+*.ckpt
+*.pt
+
+# OS/editor
+.DS_Store
+Thumbs.db
